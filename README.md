@@ -21,8 +21,14 @@
 * **Deployment:** [Vercel](https://vercel.com/)
 
 ---
+## 🌐 Live Demo
 
+Aplicația este publicată și poate fi accesată în timp real aici:  
+👉 **[https://latimp-auto.vercel.app](https://latimp-auto.vercel.app)**
+
+---
 ## 🛠️ Instalare și Rulare Locală
+
 
 1. **Clonează repozitoriul:**
    ```bash
