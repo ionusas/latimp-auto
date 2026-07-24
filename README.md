@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚗 LaTimp Auto
 
-## Getting Started
+> **Garajul tău virtual inteligent.** Monitorizează actele, reviziile și mentenanța mașinii tale într-un singur loc, fără grija amenzilor sau a termenelor depășite.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 📌 Despre Proiect
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**LaTimp Auto** este o aplicație web creată pentru a ajuta șoferii să gestioneze eficient toate obligațiile auto:
+* 📅 **Actele mașinii:** ITP, RCA, Rovinietă, CASCO.
+* 🔧 **Revizii tehnice:** Schimb de ulei, plăcuțe de frână, filtre.
+* 🚦 **Status intuitiv:** Vizualizare rapidă pe bază de culori (Verde / Galben / Roșu) în funcție de urgență.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 Tehnologii Utilizate
 
-## Learn More
+* **Framework:** [Next.js](https://nextjs.org/) (App Router, TypeScript)
+* **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+* **Version Control:** Git & GitHub
+* **Deployment:** [Vercel](https://vercel.com/)
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🛠️ Instalare și Rulare Locală
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Clonează repozitoriul:**
+   ```bash
+   git clone [https://github.com/ionusas/latimp-auto.git](https://github.com/ionusas/latimp-auto.git)
+   cd latimp-auto
