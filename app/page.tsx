@@ -54,10 +54,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="text-center text-slate-500 text-sm border-t border-slate-800 pt-8 max-w-6xl mx-auto w-full">
-        © 2026 LaTimp Auto. Toate drepturile rezervate.
-      </footer>
     </main>
   );
 }
