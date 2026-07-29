@@ -3,10 +3,20 @@ import { prisma } from "@/lib/prisma";
 import { Resend } from "resend";
 import { clerkClient } from "@clerk/nextjs/server";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-
 export async function GET(req: Request) {
   try {
+    const apiKey = process.env.RESEND_API_KEY;
+    if (!apiKey) {
+      console.warn("RESEND_API_KEY este lipsă din variabilele de mediu.");
+      return NextResponse.json(
+        { error: "RESEND_API_KEY nu este configurată." },
+        { status: 500 }
+      );
+    }
+
+    // Instanțiere sigură, rulată DOAR în momentul apelării rutei
+    const resend = new Resend(apiKey);
+
     const today = new Date();
     today.setHours(0, 0, 0, 0);
 
