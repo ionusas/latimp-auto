@@ -1,0 +1,36 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Car {
+  id            String    @id @default(cuid())
+  userId        String
+  brand         String
+  model         String?
+  plateNumber   String
+  itpDate       DateTime?
+  rcaDate       DateTime?
+  rovinietaDate DateTime?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  expenses      Expense[]
+}
+
+model Expense {
+  id          String   @id @default(cuid())
+  carId       String
+  car         Car      @relation(fields: [carId], references: [id], onDelete: Cascade)
+  category    String   // ex: "SERVICE", "COMBUSTIBIL", "RCA/ITP", "ALTELE"
+  title       String   // ex: Schimb ulei & filtre, Alimentare Rompetrol
+  amount      Float    // Valoarea în RON
+  mileage     Int?     // Kilometraj opțional
+  date        DateTime @default(now())
+  notes       String?  
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
